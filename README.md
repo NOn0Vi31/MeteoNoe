@@ -14,3 +14,11 @@ gradle assembleDebug
 L'APK de débogage est généré dans
 `app/build/outputs/apk/debug/app-debug.apk`. Le workflow GitHub Actions le
 compile à chaque push et publie cet APK comme artefact.
+
+## Revue des changements et maintenance
+
+Dans Copilot, sélectionnez l'agent **MeteoNoe Maintenance** (`.github/agents/meteonoe-maintenance.agent.md`)
+pour obtenir une liste priorisée des actions requises pour une modification,
+une nouvelle fonctionnalité ou la maintenance du dépôt. Il vérifie notamment
+les tests, la documentation, la compatibilité Android/widget et le build.
+L'agent est consultatif et doit être lancé manuellement.

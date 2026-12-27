@@ -2,6 +2,9 @@
 
 Widget Android de météo pour Noé (31410), alimenté par l'API Open-Meteo.
 
+Consultez [la présentation et le schéma d'architecture](docs/architecture.md)
+pour comprendre les fonctions de l'application et le flux de mise à jour.
+
 ## Compilation
 
 Ouvrir le dossier du dépôt dans Android Studio, ou compiler en ligne de commande

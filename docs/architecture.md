@@ -93,8 +93,9 @@ il n'y a pas de sélection de ville ou de suivi GPS.
 
 ## Build
 
-Le projet utilise Gradle 9.9.4, Kotlin 2.5.0, Android Gradle Plugin 9.5.3, JDK
-17 et compile pour l'API Android 37 (minimum API 26). Il cible Android 14 (API
-34) pour éviter de modifier le comportement runtime lors d'une mise à jour des
-dépendances. Pour les commandes de build et le téléchargement de l'APK produit
-par GitHub Actions, voir le [README](../README.md#compilation).
+Le projet utilise Gradle 9.9.4, Android Gradle Plugin 9.5.3 avec le support
+Kotlin intégré, JDK 17 et compile pour l'API Android 37 (minimum API 26). La
+cible de bytecode Kotlin suit la compatibilité Java configurée à 17. Il cible
+Android 14 (API 34) pour éviter de modifier le comportement runtime lors d'une
+mise à jour des dépendances. Pour les commandes de build et le téléchargement
+de l'APK produit par GitHub Actions, voir le [README](../README.md#compilation).
